@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Municipalidad de Cholchol – Chol Chol Avanza</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ═══ NAVBAR ═══ -->
+<nav class="navbar navbar-expand-lg navbar-muni">
+  <div class="container-fluid px-0">
+    <a class="brand-box text-decoration-none" href="#">
+      <div class="brand-icon"><i class="bi bi-buildings"></i></div>
+      <div class="brand-text">
+        <span>Municipalidad de</span>
+        <strong>Cholchol</strong>
+      </div>
+    </a>
+    <button class="navbar-toggler me-3" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tramites">Trámites</a></li>
+        <li class="nav-item"><a class="nav-link" href="#informaciones">Informaciones</a></li>
+        <li class="nav-item"><a class="nav-link" href="#encuestas">Encuestas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#patrimonio">Patrimonio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        <li class="nav-item"><a class="nav-link" href="#donde">Dónde Estamos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contactos-relevantes">Contactos</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Quick strip -->
+<div class="quick-strip d-none d-md-block">
+  <div class="container-fluid text-center">
+    <a href="https://www.portaltransparencia.cl" target="_blank"><i class="bi bi-eye me-1"></i>Transparencia Activa</a>
+    <a href="https://cholcholpagos.insico.cl/PermisoCirculacion" target="_blank"><i class="bi bi-car-front me-1"></i>Permiso Circulación</a>
+    <a href="https://www.portaltransparencia.cl/PortalPdT/ingreso-sai-v2?idOrg=498" target="_blank"><i class="bi bi-info-circle me-1"></i>Solicitar Información</a>
+    <a href="https://www.leylobby.gob.cl/instituciones/MU045" target="_blank"><i class="bi bi-file-earmark-text me-1"></i>Ley Lobby</a>
+  </div>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section id="main" class="hero">
+  <div class="container position-relative">
+    <div class="row align-items-center">
+      <div class="col-lg-7">
+        <div class="hero-badge">Chol Chol Avanza</div>
+        <h1>Municipalidad de<br><em>Cholchol</em></h1>
+        <p class="lead">Trabajamos cada día por el bienestar de nuestra comunidad, honrando la historia y el patrimonio mapuche de nuestra comarca.</p>
+        <div class="hero-btns">
+          <a href="#tramites" class="btn-ocre">Ver Trámites</a>
+          <a href="#contacto" class="btn-outline-light-muni">Contáctanos</a>
+        </div>
+        <div class="mt-4 d-flex gap-4 flex-wrap hero-meta">
+          <span><i class="bi bi-clock me-1"></i>Lun–Vie 08:30 – 14:00 hrs</span>
+          <span><i class="bi bi-telephone me-1"></i>452 734 200</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ GALERÍA ═══ -->
+<section id="galeria">
+  <div class="container">
+    <div class="row mb-4">
+      <div class="col">
+        <div class="section-label">Galería de Imágenes</div>
+        <h2 class="section-title">Nuestra Comuna</h2>
+        <div class="section-divider"></div>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <i class="bi bi-image gallery-placeholder-icon"></i>
+        <div class="gallery-overlay">Plaza y Frontis Municipal</div>
+      </div>
+      <div class="gallery-item">
+        <i class="bi bi-water gallery-placeholder-icon"></i>
+        <div class="gallery-overlay">Río Cholchol</div>
+      </div>
+      <div class="gallery-item">
+        <i class="bi bi-tree gallery-placeholder-icon"></i>
+        <div class="gallery-overlay">Paisaje Comunal</div>
+      </div>
+      <div class="gallery-item">
+        <i class="bi bi-houses gallery-placeholder-icon"></i>
+        <div class="gallery-overlay">Ruka – Patrimonio Mapuche</div>
+      </div>
+      <div class="gallery-item">
+        <i class="bi bi-geo-alt gallery-placeholder-icon"></i>
+        <div class="gallery-overlay">Puente Cholchol</div>
+      </div>
+    </div>
+    <div class="text-center mt-4">
+      <a href="#" class="btn btn-outline-secondary btn-sm px-4">Ver galería completa <i class="bi bi-arrow-right ms-1"></i></a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ TRÁMITES ═══ -->
+<section id="tramites">
+  <div class="container">
+    <div class="row mb-4">
+      <div class="col">
+        <div class="section-label">Gestión Municipal</div>
+        <h2 class="section-title">Trámites en Línea</h2>
+        <div class="section-divider"></div>
+        <p class="text-muted" style="max-width:500px;font-size:.9rem;">Accede a los servicios y trámites más frecuentes de manera rápida y sencilla.</p>
+      </div>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="https://cholcholpagos.insico.cl/PermisoCirculacion" target="_blank" class="tramite-card">
+          <div class="tramite-icon"><i class="bi bi-car-front"></i></div>
+          <h5>Permiso de Circulación</h5>
+          <p>Pago y renovación en línea</p>
+          <span class="arrow">Ir al trámite <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="#" class="tramite-card">
+          <div class="tramite-icon"><i class="bi bi-file-earmark-check"></i></div>
+          <h5>Patentes Comerciales</h5>
+          <p>Solicitud y renovación de patentes</p>
+          <span class="arrow">Ir al trámite <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="#" class="tramite-card">
+          <div class="tramite-icon"><i class="bi bi-house-check"></i></div>
+          <h5>Certificado Residencia</h5>
+          <p>Obtén tu certificado domiciliario</p>
+          <span class="arrow">Ir al trámite <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="#" class="tramite-card">
+          <div class="tramite-icon"><i class="bi bi-people"></i></div>
+          <h5>Organizaciones Sociales</h5>
+          <p>Registro y gestión de JJVV y clubes</p>
+          <span class="arrow">Ir al trámite <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="#" class="tramite-card">
+          <div class="tramite-icon"><i class="bi bi-mortarboard"></i></div>
+          <h5>Becas Municipales</h5>
+          <p>Postulación y seguimiento</p>
+          <span class="arrow">Ir al trámite <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="#" class="tramite-card">
+          <div class="tramite-icon"><i class="bi bi-building"></i></div>
+          <h5>Permisos de Edificación</h5>
+          <p>Solicitudes DOM</p>
+          <span class="arrow">Ir al trámite <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="#" class="tramite-card">
+          <div class="tramite-icon"><i class="bi bi-heart-pulse"></i></div>
+          <h5>DIDECO Social</h5>
+          <p>Subsidios y atención social</p>
+          <span class="arrow">Ir al trámite <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="https://www.portaltransparencia.cl/PortalPdT/ingreso-sai-v2?idOrg=498" target="_blank" class="tramite-card">
+          <div class="tramite-icon"><i class="bi bi-info-circle"></i></div>
+          <h5>Solicitud Información</h5>
+          <p>Portal de Transparencia</p>
+          <span class="arrow">Ir al trámite <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ INFORMACIONES ═══ -->
+<section id="informaciones">
+  <div class="container">
+    <div class="row mb-4">
+      <div class="col">
+        <div class="section-label">Noticias y Avisos</div>
+        <h2 class="section-title">Informaciones</h2>
+        <div class="section-divider"></div>
+      </div>
+    </div>
+    <div class="row g-3">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="noticia-card">
+          <div class="noticia-img"><i class="bi bi-mortarboard"></i></div>
+          <div class="card-body">
+            <span class="noticia-tag">Educación</span>
+            <h5>100 jóvenes de Cholchol beneficiados con becas para estudios superiores</h5>
+            <p>El Municipio reafirma su compromiso con el acceso equitativo a la educación apoyando a estudiantes de la comuna.</p>
+            <div class="noticia-fecha"><i class="bi bi-calendar3 me-1"></i>Mayo 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="noticia-card">
+          <div class="noticia-img"><i class="bi bi-trophy"></i></div>
+          <div class="card-body">
+            <span class="noticia-tag">Comunidad</span>
+            <h5>Municipio reconoce a dirigentes sociales que lucharon por la creación de la comuna</h5>
+            <p>En emotiva ceremonia, el alcalde Labraña rindió homenaje a quienes hicieron posible que Cholchol fuera autónoma.</p>
+            <div class="noticia-fecha"><i class="bi bi-calendar3 me-1"></i>Abril 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="noticia-card">
+          <div class="noticia-img"><i class="bi bi-file-earmark-text"></i></div>
+          <div class="card-body">
+            <span class="noticia-tag">Administrativo</span>
+            <h5>Renovación de Patentes de Alcoholes – Periodo Enero a Junio 2026</h5>
+            <p>Los titulares de patentes de alcoholes deben presentar su renovación en las fechas indicadas.</p>
+            <div class="noticia-fecha"><i class="bi bi-calendar3 me-1"></i>Enero 2026</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="noticia-card">
+          <div class="noticia-img"><i class="bi bi-shield-check"></i></div>
+          <div class="card-body">
+            <span class="noticia-tag">Prevención</span>
+            <h5>SENDA: Más Comunidad, Más Prevención</h5>
+            <p>Programa de prevención de drogas y alcohol disponible para organizaciones de la comuna.</p>
+            <div class="noticia-fecha"><i class="bi bi-calendar3 me-1"></i>Marzo 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="noticia-card">
+          <div class="noticia-img"><i class="bi bi-broadcast"></i></div>
+          <div class="card-body">
+            <span class="noticia-tag">Transmisión</span>
+            <h5>Sesiones del Concejo Municipal en vivo</h5>
+            <p>Sigue las sesiones del Concejo Municipal a través de nuestro canal de YouTube oficial.</p>
+            <div class="noticia-fecha"><i class="bi bi-calendar3 me-1"></i>Permanente</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="noticia-card">
+          <div class="noticia-img"><i class="bi bi-clock-history"></i></div>
+          <div class="card-body">
+            <span class="noticia-tag">Horario</span>
+            <h5>Nuevo horario de atención desde el 03 de Febrero 2025</h5>
+            <p>El municipio atiende al público de lunes a viernes de 08:30 a 14:00 horas.</p>
+            <div class="noticia-fecha"><i class="bi bi-calendar3 me-1"></i>Febrero 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ ENCUESTAS ═══ -->
+<section id="encuestas">
+  <div class="container">
+    <div class="row mb-4">
+      <div class="col">
+        <div class="section-label">Participación Ciudadana</div>
+        <h2 class="section-title">Encuestas</h2>
+        <div class="section-divider"></div>
+        <p class="encuestas-intro">Tu opinión construye una mejor Cholchol. Participa en nuestras encuestas ciudadanas.</p>
+      </div>
+    </div>
+    <div class="row g-3">
+      <div class="col-12 col-md-4">
+        <div class="encuesta-card">
+          <div class="encuesta-num">01</div>
+          <h5>Encuesta de Satisfacción Municipal</h5>
+          <p>Evalúa los servicios entregados por el municipio y ayúdanos a mejorar la atención ciudadana.</p>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScBBsnUVPRz9K-SMc7p-sMfZ_s3tTOPvUYjnOr_viCpk6u3TQ/viewform" target="_blank" class="btn-encuesta">Participar <i class="bi bi-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="encuesta-card">
+          <div class="encuesta-num">02</div>
+          <h5>Encuesta de Necesidades Comunales</h5>
+          <p>Cuéntanos cuáles son las principales necesidades de tu sector para orientar la inversión municipal.</p>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScbQ-UPctjQiDLlZRugqqbz1XkY-YPuxFAHfcySveaAMzvBkw/viewform" target="_blank" class="btn-encuesta">Participar <i class="bi bi-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="encuesta-card">
+          <div class="encuesta-num">03</div>
+          <h5>Encuesta de Diversidades – INE</h5>
+          <p>Participa en la encuesta nacional del INE sobre diversidades culturales y de identidad.</p>
+          <a href="https://respondediversidades.ine.gob.cl/" target="_blank" class="btn-encuesta">Participar <i class="bi bi-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ PATRIMONIO ═══ -->
+<section id="patrimonio">
+  <div class="container">
+    <div class="row mb-4">
+      <div class="col">
+        <div class="section-label">Cultura e Identidad</div>
+        <h2 class="section-title">Patrimonio</h2>
+        <div class="section-divider"></div>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="patrimonio-feature">
+          <h3>Territorio Mapuche</h3>
+          <p>Cholchol es una comuna profundamente arraigada en la cultura mapuche. Nuestro patrimonio es nuestra identidad y nuestro orgullo.</p>
+          <a href="https://municholchol.cl/patrimonio" target="_blank" class="btn-encuesta mt-3 d-inline-block">Explorar Patrimonio</a>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="patrimonio-item">
+          <h6><i class="bi bi-geo-alt me-2"></i>Trapelacucha – Escultura Monumental</h6>
+          <p>Figura representativa del pueblo mapuche instalada en el frontis municipal en honor al Comité Pro-Restitución de la Comuna.</p>
+        </div>
+        <div class="patrimonio-item">
+          <h6><i class="bi bi-water me-2"></i>Puente y Río Cholchol</h6>
+          <p>Icónico cruce histórico que conecta la comuna con su entorno natural y ha sido escenario de la historia local por generaciones.</p>
+        </div>
+        <div class="patrimonio-item">
+          <h6><i class="bi bi-house me-2"></i>Ruka Tradicional Mapuche</h6>
+          <p>Vivienda tradicional mapuche preservada como símbolo de identidad cultural y punto de encuentro comunitario.</p>
+        </div>
+        <div class="patrimonio-item">
+          <h6><i class="bi bi-calendar-event me-2"></i>Historia de la Restitución Comunal</h6>
+          <p>El 12 de abril de 2004, Cholchol se independizó de Nueva Imperial, gracias a décadas de lucha de sus dirigentes sociales.</p>
+        </div>
+        <div class="patrimonio-item">
+          <h6><i class="bi bi-palette me-2"></i>Arte y Artesanía Mapuche</h6>
+          <p>Tejidos, platería y expresiones artísticas que mantienen viva la tradición cultural del pueblo mapuche en nuestra comarca.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ CONTACTO ═══ -->
+<section id="contacto">
+  <div class="container">
+    <div class="row mb-4">
+      <div class="col">
+        <div class="section-label">Escríbenos</div>
+        <h2 class="section-title">Contacto</h2>
+        <div class="section-divider"></div>
+      </div>
+    </div>
+    <div class="row g-4">
+
+      <!-- Formulario -->
+      <div class="col-lg-7">
+        <div class="contact-form-wrap">
+          <h5 class="mb-1 form-title">Envíanos tu mensaje</h5>
+          <p class="mb-4 form-subtitle">Los campos marcados con <span class="required-mark">*</span> son obligatorios.</p>
+          <form id="formContacto" novalidate>
+            <div class="row g-3">
+
+              <div class="col-md-6">
+                <label class="form-label" for="nombre">Nombre <span class="required-mark">*</span></label>
+                <input type="text" class="form-control" id="nombre" placeholder="Tu nombre" autocomplete="given-name" />
+                <div class="field-error" id="err-nombre"></div>
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label" for="apellido">Apellido <span class="required-mark">*</span></label>
+                <input type="text" class="form-control" id="apellido" placeholder="Tu apellido" autocomplete="family-name" />
+                <div class="field-error" id="err-apellido"></div>
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label" for="email">Correo electrónico <span class="required-mark">*</span></label>
+                <input type="email" class="form-control" id="email" placeholder="correo@ejemplo.cl" autocomplete="email" />
+                <div class="field-error" id="err-email"></div>
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label" for="telefono">Teléfono <span class="optional-mark">(opcional)</span></label>
+                <input type="tel" class="form-control" id="telefono" placeholder="+56 9 1234 5678" autocomplete="tel" />
+              </div>
+
+              <div class="col-12">
+                <label class="form-label" for="motivo">Motivo de contacto <span class="required-mark">*</span></label>
+                <select class="form-select" id="motivo">
+                  <option value="" disabled selected>Selecciona un motivo...</option>
+                  <option value="Trámite municipal">Trámite municipal</option>
+                  <option value="Información general">Información general</option>
+                  <option value="Reclamo o sugerencia">Reclamo o sugerencia</option>
+                  <option value="Asistencia social">Asistencia social</option>
+                  <option value="Permiso o autorización">Permiso o autorización</option>
+                  <option value="Consulta educacional">Consulta educacional</option>
+                  <option value="Otro">Otro</option>
+                </select>
+                <div class="field-error" id="err-motivo"></div>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label" for="mensaje">Mensaje <span class="optional-mark">(opcional)</span></label>
+                <textarea class="form-control" id="mensaje" rows="4" placeholder="Detalla tu consulta o solicitud..."></textarea>
+              </div>
+
+              <div class="col-12">
+                <button type="submit" class="btn-submit">
+                  <i class="bi bi-send me-2"></i>Enviar Mensaje
+                </button>
+                <div id="formMsg" class="mt-3 form-msg"></div>
+              </div>
+
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Info de contacto -->
+      <div class="col-lg-5">
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="bi bi-geo-alt"></i></div>
+          <div>
+            <h6>Dirección</h6>
+            <p>José Joaquín Pérez 449<br>Cholchol, La Araucanía</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="bi bi-telephone"></i></div>
+          <div>
+            <h6>Teléfono</h6>
+            <p>452 734 200</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="bi bi-envelope"></i></div>
+          <div>
+            <h6>Correo de Contacto</h6>
+            <p>contacto@municholchol.cl</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="bi bi-clock"></i></div>
+          <div>
+            <h6>Horario de atención</h6>
+            <p>Lunes a Viernes<br>08:30 – 14:00 hrs</p>
+          </div>
+        </div>
+        <div class="contact-transparency-note">
+          <i class="bi bi-info-circle me-2"></i>También puedes hacer tu solicitud formal de información a través del
+          <a href="https://www.portaltransparencia.cl" target="_blank">Portal de Transparencia</a>.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ DONDE ESTAMOS ═══ -->
+<section id="donde">
+  <div class="container">
+    <div class="row mb-4">
+      <div class="col">
+        <div class="section-label">Ubicación</div>
+        <h2 class="section-title">Dónde Estamos</h2>
+        <div class="section-divider"></div>
+      </div>
+    </div>
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-8">
+        <div class="map-embed">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3085.6!2d-72.8451645!3d-38.6021996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9614e2a1c5ecef9b%3A0xa8a5fbf2a2f5c5f0!2sMunicipalidad%20de%20Cholchol!5e0!3m2!1ses!2scl!4v1700000000000"
+            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="location-badge">
+          <i class="bi bi-building"></i>
+          <div>
+            <h6>Municipalidad de Cholchol</h6>
+            <p>José Joaquín Pérez 449, Cholchol</p>
+          </div>
+        </div>
+        <div class="location-badge">
+          <i class="bi bi-bus-front"></i>
+          <div>
+            <h6>Cómo llegar</h6>
+            <p>Buses desde Temuco y Nueva Imperial con frecuencia regular</p>
+          </div>
+        </div>
+        <div class="location-badge">
+          <i class="bi bi-geo"></i>
+          <div>
+            <h6>Coordenadas</h6>
+            <p>-38.6022°, -72.8452° (La Araucanía, Chile)</p>
+          </div>
+        </div>
+        <div class="location-badge">
+          <i class="bi bi-p-circle"></i>
+          <div>
+            <h6>Estacionamiento</h6>
+            <p>Disponible en calles adyacentes al municipio</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ CONTACTOS RELEVANTES ═══ -->
+<section id="contactos-relevantes">
+  <div class="container">
+    <div class="row mb-4">
+      <div class="col">
+        <div class="section-label">Directorio Municipal</div>
+        <h2 class="section-title">Contactos Relevantes</h2>
+        <div class="section-divider"></div>
+      </div>
+    </div>
+    <div class="row g-3">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="contacto-card">
+          <div class="contacto-avatar"><i class="bi bi-person-badge"></i></div>
+          <div>
+            <div class="cargo">Alcalde</div>
+            <h6>Álvaro Labraña</h6>
+            <p class="dato"><i class="bi bi-envelope"></i>alcalde@municholchol.cl</p>
+            <p class="dato"><i class="bi bi-telephone"></i>452 734 200</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="contacto-card">
+          <div class="contacto-avatar"><i class="bi bi-people"></i></div>
+          <div>
+            <div class="cargo">Oficina de Partes</div>
+            <h6>Unidad de Atención</h6>
+            <p class="dato"><i class="bi bi-envelope"></i>oficinadepartes@municholchol.cl</p>
+            <p class="dato"><i class="bi bi-telephone"></i>452 734 200</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="contacto-card">
+          <div class="contacto-avatar"><i class="bi bi-heart-pulse"></i></div>
+          <div>
+            <div class="cargo">DIDECO</div>
+            <h6>Desarrollo Comunitario</h6>
+            <p class="dato"><i class="bi bi-envelope"></i>dideco@municholchol.cl</p>
+            <p class="dato"><i class="bi bi-telephone"></i>452 734 200 int. 2</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="contacto-card">
+          <div class="contacto-avatar"><i class="bi bi-building"></i></div>
+          <div>
+            <div class="cargo">DOM</div>
+            <h6>Dirección de Obras</h6>
+            <p class="dato"><i class="bi bi-envelope"></i>dom@municholchol.cl</p>
+            <p class="dato"><i class="bi bi-telephone"></i>452 734 200 int. 3</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="contacto-card">
+          <div class="contacto-avatar"><i class="bi bi-mortarboard"></i></div>
+          <div>
+            <div class="cargo">DAEM</div>
+            <h6>Educación Municipal</h6>
+            <p class="dato"><i class="bi bi-envelope"></i>daem@municholchol.cl</p>
+            <p class="dato"><i class="bi bi-telephone"></i>452 734 200 int. 4</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="contacto-card">
+          <div class="contacto-avatar"><i class="bi bi-clipboard2-pulse"></i></div>
+          <div>
+            <div class="cargo">CECOSF / Salud</div>
+            <h6>Departamento de Salud</h6>
+            <p class="dato"><i class="bi bi-envelope"></i>salud@municholchol.cl</p>
+            <p class="dato"><i class="bi bi-telephone"></i>452 734 200 int. 5</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-12 col-md-4">
+        <div class="footer-brand mb-3">
+          <span>Municipalidad de</span><br>
+          <strong>Cholchol</strong>
+        </div>
+        <p class="footer-desc">Comprometidos con el desarrollo, la cultura y el bienestar de la comunidad de Cholchol.</p>
+        <div class="d-flex gap-2 mt-3">
+          <a href="https://www.youtube.com/@MunicipalidaddeCholcholOficial/streams" target="_blank" class="social-btn"><i class="bi bi-youtube"></i></a>
+          <a href="#" class="social-btn"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-md-2">
+        <h6>Navegación</h6>
+        <ul>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#tramites">Trámites</a></li>
+          <li><a href="#informaciones">Informaciones</a></li>
+          <li><a href="#encuestas">Encuestas</a></li>
+          <li><a href="#patrimonio">Patrimonio</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <h6>Servicios</h6>
+        <ul>
+          <li><a href="https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU045" target="_blank">Transparencia</a></li>
+          <li><a href="https://cholcholpagos.insico.cl/PermisoCirculacion" target="_blank">Perm. Circulación</a></li>
+          <li><a href="https://www.portaltransparencia.cl/PortalPdT/ingreso-sai-v2?idOrg=498" target="_blank">SAI</a></li>
+          <li><a href="https://www.leylobby.gob.cl/instituciones/MU045" target="_blank">Ley Lobby</a></li>
+        </ul>
+      </div>
+      <div class="col-12 col-md-4">
+        <h6>Contacto</h6>
+        <ul>
+          <li><i class="bi bi-geo-alt me-2 footer-icon"></i>José Joaquín Pérez 449, Cholchol</li>
+          <li><i class="bi bi-telephone me-2 footer-icon"></i>452 734 200</li>
+          <li><i class="bi bi-envelope me-2 footer-icon"></i>contacto@municholchol.cl</li>
+          <li><i class="bi bi-clock me-2 footer-icon"></i>Lun–Vie 08:30 – 14:00 hrs</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex justify-content-between flex-wrap gap-2">
+      <span>© 2025 Municipalidad de Cholchol. Todos los derechos reservados.</span>
+      <span>Chol Chol Avanza – La Araucanía, Chile</span>
+    </div>
+  </div>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Lógica propia -->
+<script src="utils.js"></script>
+
+</body>
+</html>
